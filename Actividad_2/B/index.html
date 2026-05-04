@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokedex AJAX - Scroll Infinito</title>
+    <!-- Vinculación de la hoja de estilos externa -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Pokédex (Scroll Infinito)</h1>
+        <p>Baja hacia el final de la página para cargar más Pokémon automáticamente.</p>
+    </header>
+
+    <!-- Contenedor principal donde se insertarán las tarjetas de los Pokémon -->
+    <main>
+        <div id="pokemon-grid" class="grid-container">
+            <!-- Las tarjetas se generan dinámicamente con JavaScript -->
+        </div>
+
+        <!-- Indicador de carga (spinner), oculto por defecto -->
+        <div id="loading" class="loading hidden">
+            <div class="spinner"></div>
+            <p>Cargando Pokémon...</p>
+        </div>
+    </main>
+
+    <!-- Modal para mostrar detalles de un Pokémon (oculto por defecto) -->
+    <div id="pokemon-modal" class="modal hidden">
+        <div class="modal-content">
+            <span id="close-modal" class="close-btn">&times;</span>
+            <div id="modal-body">
+                <!-- El contenido detallado se inyecta por JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Vinculación del script con la lógica de la Pokédex -->
+    <script src="main.js"></script>
+</body>
+</html>

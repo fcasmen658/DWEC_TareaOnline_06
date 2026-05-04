@@ -1,0 +1,62 @@
+/**
+ * Diccionario de datos estático con todas las capitales de provincia y ciudades autónomas de España.
+ * 
+ * Se provee un identificador único, un nombre legible y las coordenadas geográficas (latitud y longitud).
+ * Estas coordenadas son vitales porque la API de Open-Meteo no permite búsquedas textuales directas,
+ * requiere forzosamente latitud y longitud numéricas.
+ * 
+ * @type {Array<{id: string, name: string, lat: number, lon: number}>}
+ */
+export const cities = [
+    { id: "aco", name: "A Coruña", lat: 43.3623, lon: -8.4115 },
+    { id: "ala", name: "Álava (Vitoria)", lat: 42.8468, lon: -2.6716 },
+    { id: "alb", name: "Albacete", lat: 38.9942, lon: -1.8564 },
+    { id: "ali", name: "Alicante", lat: 38.3452, lon: -0.4815 },
+    { id: "alm", name: "Almería", lat: 36.8340, lon: -2.4637 },
+    { id: "ast", name: "Asturias (Oviedo)", lat: 43.3614, lon: -5.8593 },
+    { id: "avi", name: "Ávila", lat: 40.6558, lon: -4.6896 },
+    { id: "bad", name: "Badajoz", lat: 38.8779, lon: -6.9706 },
+    { id: "bal", name: "Baleares (Palma)", lat: 39.5694, lon: 2.6502 },
+    { id: "bar", name: "Barcelona", lat: 41.3888, lon: 2.1590 },
+    { id: "biz", name: "Bizkaia (Bilbao)", lat: 43.2627, lon: -2.9253 },
+    { id: "bur", name: "Burgos", lat: 42.3439, lon: -3.6969 },
+    { id: "cac", name: "Cáceres", lat: 39.4765, lon: -6.3722 },
+    { id: "cad", name: "Cádiz", lat: 36.5298, lon: -6.2926 },
+    { id: "can", name: "Cantabria (Santander)", lat: 43.4647, lon: -3.8044 },
+    { id: "cas", name: "Castellón", lat: 39.9864, lon: -0.0369 },
+    { id: "ceu", name: "Ceuta", lat: 35.8883, lon: -5.3162 },
+    { id: "ciu", name: "Ciudad Real", lat: 39.4733, lon: -3.9261 },
+    { id: "cor", name: "Córdoba", lat: 37.8882, lon: -4.7794 },
+    { id: "cue", name: "Cuenca", lat: 40.0704, lon: -2.1374 },
+    { id: "gip", name: "Gipuzkoa (San Sebastián)", lat: 43.3183, lon: -1.9812 },
+    { id: "gir", name: "Girona", lat: 41.9794, lon: 2.8214 },
+    { id: "gra", name: "Granada", lat: 37.1773, lon: -3.5986 },
+    { id: "gua", name: "Guadalajara", lat: 40.6291, lon: -3.1676 },
+    { id: "huel", name: "Huelva", lat: 37.2614, lon: -6.9447 },
+    { id: "hue", name: "Huesca", lat: 42.1401, lon: -0.4089 },
+    { id: "jae", name: "Jaén", lat: 37.7692, lon: -3.7903 },
+    { id: "leo", name: "León", lat: 42.5987, lon: -5.5671 },
+    { id: "lle", name: "Lleida", lat: 41.6167, lon: 0.6222 },
+    { id: "lug", name: "Lugo", lat: 43.0121, lon: -7.5558 },
+    { id: "mad", name: "Madrid", lat: 40.4165, lon: -3.7026 },
+    { id: "mal", name: "Málaga", lat: 36.7202, lon: -4.4203 },
+    { id: "mel", name: "Melilla", lat: 35.2937, lon: -2.9383 },
+    { id: "mur", name: "Murcia", lat: 37.9870, lon: -1.1300 },
+    { id: "nav", name: "Navarra (Pamplona)", lat: 42.8125, lon: -1.6458 },
+    { id: "our", name: "Ourense", lat: 43.0125, lon: -7.5551 },
+    { id: "pal", name: "Palencia", lat: 42.0095, lon: -4.5241 },
+    { id: "pon", name: "Pontevedra", lat: 42.431, lon: -8.6444 },
+    { id: "rio", name: "La Rioja (Logroño)", lat: 42.4627, lon: -2.4450 },
+    { id: "sal", name: "Salamanca", lat: 42.0095, lon: -4.5241 },
+    { id: "seg", name: "Segovia", lat: 40.9429, lon: -4.1088 },
+    { id: "sev", name: "Sevilla", lat: 37.3828, lon: -5.9732 },
+    { id: "sor", name: "Soria", lat: 41.7640, lon: -2.4688 },
+    { id: "tar", name: "Tarragona", lat: 41.1189, lon: 1.2445 },
+    { id: "tfe", name: "Tenerife (Santa Cruz)", lat: 28.4682, lon: -16.2546 },
+    { id: "ter", name: "Teruel", lat: 40.3456, lon: -1.1065 },
+    { id: "tol", name: "Toledo", lat: 39.8628, lon: -4.0273 },
+    { id: "val", name: "Valencia", lat: 39.4697, lon: -0.3774 },
+    { id: "vll", name: "Valladolid", lat: 41.6523, lon: -4.7245 },
+    { id: "zam", name: "Zamora", lat: 41.5034, lon: -5.7463 },
+    { id: "zar", name: "Zaragoza", lat: 41.6561, lon: -0.8773 }
+];

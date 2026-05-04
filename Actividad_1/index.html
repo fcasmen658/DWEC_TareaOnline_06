@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio AJAX - Perros y Gatos</title>
+    <!-- Vinculación de la hoja de estilos externa -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Se importa la librería Axios usando un CDN (Content Delivery Network). 
+         Esto permite utilizar axios globalmente en nuestro archivo main.js -->
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Generador Aleatorio de Mascotas</h1>
+        
+        <!-- Bloque de advertencia sobre buenas prácticas de seguridad con API Keys -->
+        <p class="nota-seguridad">
+            <strong>Nota sobre seguridad:</strong> En este ejercicio las URLs de las APIs son públicas o podrían requerir API Keys en el código de lado del cliente (Frontend). En un entorno real de producción, las API Keys deben ocultarse en el backend (por ejemplo usando variables de entorno o un proxy) para evitar ser expuestas o interceptadas.
+        </p>
+    </header>
+
+    <!-- Contenedor principal que flexibilizará las tarjetas lado a lado -->
+    <main class="container">
+        
+        <!-- ==========================================
+             Sección dedicada a la API de Perros (Fetch)
+             ========================================== -->
+        <section class="card">
+            <h2>Perro Random (Fetch + Promises)</h2>
+            <div class="image-container">
+                <!-- Indicador visual de carga (Spinner). Se oculta/muestra por JS -->
+                <div id="dog-spinner" class="spinner"></div>
+                <!-- Imagen vacía inicialmente. Aquí se inyectará la URL devuelta por la API -->
+                <img id="dog-image" src="" alt="Imagen de un perro" class="hidden">
+            </div>
+            <!-- Mensaje de error por defecto oculto. Solo se muestra si la promesa de Fetch cae en el catch() -->
+            <p id="dog-error" class="error-msg hidden">Error al cargar el perro :(</p>
+            
+            <!-- Botón para solicitar una nueva imagen. Llama a la función asignada por EventListener en main.js -->
+            <button id="btn-dog">¡Recargar Perro!</button>
+        </section>
+
+        <!-- ==========================================
+             Sección dedicada a la API de Gatos (Axios)
+             ========================================== -->
+        <section class="card">
+            <h2>Gato Random (Axios + Async/Await)</h2>
+            <div class="image-container">
+                <!-- Indicador visual de carga (Spinner). Se oculta/muestra por JS -->
+                <div id="cat-spinner" class="spinner"></div>
+                <!-- Imagen vacía inicialmente. Aquí se inyectará la URL devuelta por la API -->
+                <img id="cat-image" src="" alt="Imagen de un gato" class="hidden">
+            </div>
+            <!-- Mensaje de error por defecto oculto. Solo se muestra si el bloque try/catch de Axios detecta un fallo -->
+            <p id="cat-error" class="error-msg hidden">Error al cargar el gato :(</p>
+            
+            <!-- Botón para solicitar una nueva imagen. Llama a la función asignada por EventListener en main.js -->
+            <button id="btn-cat">¡Recargar Gato!</button>
+        </section>
+    </main>
+
+    <!-- Vinculación del script que controla la lógica y peticiones HTTP de la página -->
+    <script src="main.js"></script>
+</body>
+</html>

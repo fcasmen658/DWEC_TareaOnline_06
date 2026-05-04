@@ -1,0 +1,171 @@
+/* Reset básico y fuente */
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #f0f2f5;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+header h1 {
+    color: #cc0000;
+    margin-bottom: 10px;
+}
+
+/* Grid para listar los pokemon en dos columnas */
+.grid-container {
+    display: grid;
+    /* Fuerza a mostrar exactamente 2 columnas */
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    width: 100%;
+    max-width: 1000px;
+}
+
+/* Tarjeta individual de Pokémon */
+.pokemon-card {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Efecto al pasar el ratón por encima de la tarjeta */
+.pokemon-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+}
+
+.pokemon-card img {
+    width: 96px;
+    height: 96px;
+    background-color: #f8f9fa;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.pokemon-name {
+    text-transform: capitalize;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+/* ==========================================
+   Estilos del contenedor de Carga (Spinner)
+   ========================================== */
+.loading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.spinner {
+    border: 4px solid #f3f3f3;
+    border-top: 4px solid #cc0000;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    animation: spin 1s linear infinite;
+    margin-bottom: 10px;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* ==========================================
+   Estilos del Modal (Capa emergente)
+   ========================================== */
+.modal {
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6); /* Fondo oscurecido semitransparente */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 400px;
+    position: relative;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    text-align: center;
+}
+
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 28px;
+    font-weight: bold;
+    color: #aaa;
+    cursor: pointer;
+}
+
+.close-btn:hover {
+    color: #333;
+}
+
+.modal-body img {
+    width: 150px;
+    height: 150px;
+    background-color: #f0f2f5;
+    border-radius: 50%;
+}
+
+.modal-body h2 {
+    text-transform: capitalize;
+    margin: 10px 0;
+    font-size: 1.8rem;
+}
+
+.modal-body p {
+    margin: 5px 0;
+    font-size: 1.1rem;
+}
+
+/* Etiquetas para los tipos de Pokémon */
+.types span {
+    display: inline-block;
+    background-color: #e9ecef;
+    padding: 5px 10px;
+    border-radius: 15px;
+    margin: 5px 5px 0 0;
+    text-transform: capitalize;
+    font-size: 0.9rem;
+    font-weight: bold;
+}

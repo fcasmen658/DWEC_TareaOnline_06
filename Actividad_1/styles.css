@@ -1,0 +1,122 @@
+/* Reseteo de márgenes y modelo de caja para consistencia en navegadores */
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Diseño general del cuerpo de la página */
+body {
+    background-color: #f4f4f9;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centrado horizontal del contenido */
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 2rem;
+    max-width: 800px;
+}
+
+/* Estilo para la advertencia de seguridad con colores de alerta (amarillo) */
+.nota-seguridad {
+    background-color: #fff3cd;
+    border-left: 4px solid #ffecb5;
+    padding: 10px;
+    font-size: 0.9rem;
+    color: #856404;
+}
+
+/* Contenedor Flexbox para distribuir las tarjetas de mascotas */
+.container {
+    display: flex;
+    gap: 20px; /* Separación entre elementos hijos */
+    flex-wrap: wrap; /* Permitir que las tarjetas bajen a otra línea en pantallas pequeñas */
+    justify-content: center;
+    width: 100%;
+}
+
+/* Tarjeta individual que enmarca cada elemento (Perro / Gato) */
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px; /* Bordes suavizados */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* Efecto de elevación */
+    width: 320px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Contenedor que agrupa tanto el spinner como la imagen final */
+.image-container {
+    width: 100%;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #e9ecef; /* Color de fondo gris tenue mientras carga */
+    border-radius: 4px;
+    margin: 15px 0;
+    overflow: hidden; /* Evita que la imagen sobresalga del contenedor */
+    position: relative;
+}
+
+/* Comportamiento de la imagen descargada de la API */
+img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Recorta la imagen para que llene todo el marco sin distorsionar proporciones */
+    transition: opacity 0.3s ease; /* Transición suave al aparecer */
+}
+
+/* Estilos comunes para todos los botones interactivos */
+button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.3s;
+}
+
+/* Efecto visual al pasar el ratón por encima del botón */
+button:hover {
+    background-color: #0056b3;
+}
+
+/* ==========================================
+   CSS Spinner - Indicador visual de Carga
+   ========================================== */
+.spinner {
+    border: 6px solid #f3f3f3; /* Borde gris claro base */
+    border-top: 6px solid #007bff; /* Borde azul animado en la parte superior */
+    border-radius: 50%; /* Lo convierte en un círculo */
+    width: 40px;
+    height: 40px;
+    animation: spin 1s linear infinite; /* Enlace con la animación de rotación continua */
+    position: absolute;
+}
+
+/* Definición de la animación para girar de 0 a 360 grados */
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Clase de utilidad genérica para ocultar elementos manipulados por JS (Spinner, imágenes y errores) */
+.hidden {
+    display: none !important;
+}
+
+/* Clases para destacar los mensajes de Error en rojo */
+.error-msg {
+    color: #dc3545;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
